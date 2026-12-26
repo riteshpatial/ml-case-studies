@@ -1,0 +1,201 @@
+message,label,message_length,num_exclamation,has_error_code,has_keywords,sentiment_score
+Transaction API returning failed responses.,urgent,5,0,0,0,-0.2
+Website not loading for any users.,urgent,6,0,0,0,0.0
+Critical outage affecting all clients.,urgent,5,0,0,1,0.0
+Where can I download monthly reports?,normal,6,0,0,0,-0.2
+Please guide me through the setup process.,normal,7,0,0,0,0.4
+Please confirm if my payment was received.,normal,7,0,0,0,0.2
+App keeps freezing during checkout process.,urgent,6,0,0,0,0.0
+I need details about your pricing structure.,normal,7,0,0,0,0.0
+How can I add another user to my account?,normal,9,0,0,0,0.0
+Payment system crashed suddenly.,urgent,4,0,0,0,-0.2
+"Database connection timeout, please resolve immediately.",urgent,6,0,1,1,0.0
+Please guide me through the setup process.,normal,7,0,0,0,0.4
+Can you update my billing address?,normal,6,0,0,0,0.0
+"Server is down, need help ASAP!",urgent,6,1,0,1,0.0
+Please share the link to reset password.,normal,7,0,0,0,0.2
+Can you reactivate my paused account?,normal,6,0,0,0,0.0
+App keeps freezing during checkout process.,urgent,6,0,0,0,0.0
+How can I add another user to my account?,normal,9,0,0,0,0.0
+All emails are going to spam folder suddenly.,urgent,8,0,0,0,0.0
+Urgent issue: backup system not running.,urgent,6,0,1,1,-0.2
+How can I add another user to my account?,normal,9,0,0,0,0.0
+"Server is down, need help ASAP!",urgent,6,1,0,1,0.0
+Can you resend my last invoice?,normal,6,0,0,0,0.0
+Production server inaccessible.,urgent,3,0,0,0,0.0
+Website performance extremely slow today.,urgent,5,0,0,0,0.0
+Customer data not syncing in real-time.,urgent,6,0,0,0,0.0
+"Database connection timeout, please resolve immediately.",urgent,6,0,1,1,0.0
+"Server CPU usage is 99%, needs restart.",urgent,7,0,0,0,0.0
+Can you resend my last invoice?,normal,6,0,0,0,0.0
+Can you reactivate my paused account?,normal,6,0,0,0,0.0
+Customer data not syncing in real-time.,urgent,6,0,0,0,0.0
+Transaction API returning failed responses.,urgent,5,0,0,0,-0.2
+Customer data not syncing in real-time.,urgent,6,0,0,0,0.0
+"Server is down, need help ASAP!",urgent,6,1,0,1,0.0
+How can I change my subscription plan?,normal,7,0,0,0,0.0
+How can I change my password?,normal,6,0,0,0,0.0
+How do I update my contact number?,normal,7,0,0,0,0.0
+What is the refund timeline for cancellations?,normal,7,0,0,0,0.0
+Can you resend my last invoice?,normal,6,0,0,0,0.0
+Critical outage affecting all clients.,urgent,5,0,0,1,0.0
+Transaction API returning failed responses.,urgent,5,0,0,0,-0.2
+Please share the link to reset password.,normal,7,0,0,0,0.2
+Website not loading for any users.,urgent,6,0,0,0,0.0
+All emails are going to spam folder suddenly.,urgent,8,0,0,0,0.0
+Please share the link to reset password.,normal,7,0,0,0,0.2
+Can you share API documentation?,normal,5,0,0,0,0.0
+All emails are going to spam folder suddenly.,urgent,8,0,0,0,0.0
+CRM dashboard not loading properly.,urgent,5,0,0,0,0.0
+How can I change my password?,normal,6,0,0,0,0.0
+Payment system crashed suddenly.,urgent,4,0,0,0,-0.2
+Where can I download monthly reports?,normal,6,0,0,0,-0.2
+Can you update my billing address?,normal,6,0,0,0,0.0
+Critical outage affecting all clients.,urgent,5,0,0,1,0.0
+How do I update my contact number?,normal,7,0,0,0,0.0
+How to enable two-factor authentication?,normal,5,0,0,0,0.0
+Customer reports frequent payment failures.,urgent,5,0,0,0,-0.2
+Please guide me through the setup process.,normal,7,0,0,0,0.4
+"Server CPU usage is 99%, needs restart.",urgent,7,0,0,0,0.0
+Can you update my billing address?,normal,6,0,0,0,0.0
+Website not loading for any users.,urgent,6,0,0,0,0.0
+I need details about your pricing structure.,normal,7,0,0,0,0.0
+"Server is down, need help ASAP!",urgent,6,1,0,1,0.0
+Production server inaccessible.,urgent,3,0,0,0,0.0
+Website not loading for any users.,urgent,6,0,0,0,0.0
+Website performance extremely slow today.,urgent,5,0,0,0,0.0
+Can you reactivate my paused account?,normal,6,0,0,0,0.0
+Transaction API returning failed responses.,urgent,5,0,0,0,-0.2
+Please guide me through the setup process.,normal,7,0,0,0,0.4
+Critical outage affecting all clients.,urgent,5,0,0,1,0.0
+Please explain how refunds work.,normal,5,0,0,0,0.2
+Customer data not syncing in real-time.,urgent,6,0,0,0,0.0
+Please confirm if my payment was received.,normal,7,0,0,0,0.2
+Please share the link to reset password.,normal,7,0,0,0,0.2
+Critical outage affecting all clients.,urgent,5,0,0,1,0.0
+How do I update my contact number?,normal,7,0,0,0,0.0
+Can you resend my last invoice?,normal,6,0,0,0,0.0
+Error while uploading large files.,urgent,5,0,1,0,-0.2
+Please share the link to reset password.,normal,7,0,0,0,0.2
+Please help me delete my account.,normal,6,0,0,0,0.4
+How can I add another user to my account?,normal,9,0,0,0,0.0
+Customer reports frequent payment failures.,urgent,5,0,0,0,-0.2
+Production server inaccessible.,urgent,3,0,0,0,0.0
+Website performance extremely slow today.,urgent,5,0,0,0,0.0
+Can you update my billing address?,normal,6,0,0,0,0.0
+Can you share API documentation?,normal,5,0,0,0,0.0
+Payment system crashed suddenly.,urgent,4,0,0,0,-0.2
+I need details about your pricing structure.,normal,7,0,0,0,0.0
+App keeps freezing during checkout process.,urgent,6,0,0,0,0.0
+Can you share API documentation?,normal,5,0,0,0,0.0
+Website performance extremely slow today.,urgent,5,0,0,0,0.0
+Customer reports frequent payment failures.,urgent,5,0,0,0,-0.2
+Can you resend my last invoice?,normal,6,0,0,0,0.0
+What is the refund timeline for cancellations?,normal,7,0,0,0,0.0
+App keeps freezing during checkout process.,urgent,6,0,0,0,0.0
+Payment system crashed suddenly.,urgent,4,0,0,0,-0.2
+Please explain how refunds work.,normal,5,0,0,0,0.2
+Please share the link to reset password.,normal,7,0,0,0,0.2
+All emails are going to spam folder suddenly.,urgent,8,0,0,0,0.0
+Payment system crashed suddenly.,urgent,4,0,0,0,-0.2
+Can you resend my last invoice?,normal,6,0,0,0,0.0
+"Database connection timeout, please resolve immediately.",urgent,6,0,1,1,0.0
+Critical outage affecting all clients.,urgent,5,0,0,1,0.0
+How can I change my password?,normal,6,0,0,0,0.0
+How do I update my contact number?,normal,7,0,0,0,0.0
+Please help me delete my account.,normal,6,0,0,0,0.4
+Please share the link to reset password.,normal,7,0,0,0,0.2
+"Database connection timeout, please resolve immediately.",urgent,6,0,1,1,0.0
+"Server CPU usage is 99%, needs restart.",urgent,7,0,0,0,0.0
+Can I get a demo of your premium plan?,normal,9,0,0,0,0.0
+Where can I download monthly reports?,normal,6,0,0,0,-0.2
+Please help me delete my account.,normal,6,0,0,0,0.4
+Critical outage affecting all clients.,urgent,5,0,0,1,0.0
+Is there any plan upgrade option available?,normal,7,0,0,0,0.0
+How can I change my password?,normal,6,0,0,0,0.0
+Customer reports frequent payment failures.,urgent,5,0,0,0,-0.2
+Is there any plan upgrade option available?,normal,7,0,0,0,0.0
+"Database connection timeout, please resolve immediately.",urgent,6,0,1,1,0.0
+Customer reports frequent payment failures.,urgent,5,0,0,0,-0.2
+What is the refund timeline for cancellations?,normal,7,0,0,0,0.0
+Email notifications stopped working since morning.,urgent,6,0,0,0,0.0
+Customer reports frequent payment failures.,urgent,5,0,0,0,-0.2
+Can I get a demo of your premium plan?,normal,9,0,0,0,0.0
+How to enable two-factor authentication?,normal,5,0,0,0,0.0
+What is the refund timeline for cancellations?,normal,7,0,0,0,0.0
+Transaction API returning failed responses.,urgent,5,0,0,0,-0.2
+Customer reports frequent payment failures.,urgent,5,0,0,0,-0.2
+Please explain how refunds work.,normal,5,0,0,0,0.2
+Please help me delete my account.,normal,6,0,0,0,0.4
+Users unable to log in after new update.,urgent,8,0,0,0,0.0
+Error while uploading large files.,urgent,5,0,1,0,-0.2
+How can I add another user to my account?,normal,9,0,0,0,0.0
+CRM dashboard not loading properly.,urgent,5,0,0,0,0.0
+"Database connection timeout, please resolve immediately.",urgent,6,0,1,1,0.0
+Can you reactivate my paused account?,normal,6,0,0,0,0.0
+"Database connection timeout, please resolve immediately.",urgent,6,0,1,1,0.0
+What is the refund timeline for cancellations?,normal,7,0,0,0,0.0
+Users unable to log in after new update.,urgent,8,0,0,0,0.0
+Please help me delete my account.,normal,6,0,0,0,0.4
+Our app keeps showing 500 internal server error.,urgent,8,0,1,0,-0.2
+Can you update my billing address?,normal,6,0,0,0,0.0
+Please explain how refunds work.,normal,5,0,0,0,0.2
+Can you update my billing address?,normal,6,0,0,0,0.0
+How can I add another user to my account?,normal,9,0,0,0,0.0
+App keeps freezing during checkout process.,urgent,6,0,0,0,0.0
+"Database connection timeout, please resolve immediately.",urgent,6,0,1,1,0.0
+Customer data not syncing in real-time.,urgent,6,0,0,0,0.0
+Users unable to log in after new update.,urgent,8,0,0,0,0.0
+How can I change my password?,normal,6,0,0,0,0.0
+Production server inaccessible.,urgent,3,0,0,0,0.0
+CRM dashboard not loading properly.,urgent,5,0,0,0,0.0
+How can I change my password?,normal,6,0,0,0,0.0
+Is there any plan upgrade option available?,normal,7,0,0,0,0.0
+Gateway timeout issue across all regions.,urgent,6,0,1,0,-0.2
+Users unable to log in after new update.,urgent,8,0,0,0,0.0
+Transaction API returning failed responses.,urgent,5,0,0,0,-0.2
+Gateway timeout issue across all regions.,urgent,6,0,1,0,-0.2
+I need details about your pricing structure.,normal,7,0,0,0,0.0
+Can you resend my last invoice?,normal,6,0,0,0,0.0
+Transaction API returning failed responses.,urgent,5,0,0,0,-0.2
+Production server inaccessible.,urgent,3,0,0,0,0.0
+How can I change my password?,normal,6,0,0,0,0.0
+How to enable two-factor authentication?,normal,5,0,0,0,0.0
+I need details about your pricing structure.,normal,7,0,0,0,0.0
+I need details about your pricing structure.,normal,7,0,0,0,0.0
+Customer reports frequent payment failures.,urgent,5,0,0,0,-0.2
+Gateway timeout issue across all regions.,urgent,6,0,1,0,-0.2
+Please confirm if my payment was received.,normal,7,0,0,0,0.2
+"Database connection timeout, please resolve immediately.",urgent,6,0,1,1,0.0
+Please help me delete my account.,normal,6,0,0,0,0.4
+Website not loading for any users.,urgent,6,0,0,0,0.0
+Customer data not syncing in real-time.,urgent,6,0,0,0,0.0
+Email notifications stopped working since morning.,urgent,6,0,0,0,0.0
+"Server CPU usage is 99%, needs restart.",urgent,7,0,0,0,0.0
+Transaction API returning failed responses.,urgent,5,0,0,0,-0.2
+I need details about your pricing structure.,normal,7,0,0,0,0.0
+How can I change my password?,normal,6,0,0,0,0.0
+Is there any plan upgrade option available?,normal,7,0,0,0,0.0
+Production server inaccessible.,urgent,3,0,0,0,0.0
+Please confirm if my payment was received.,normal,7,0,0,0,0.2
+Where can I download monthly reports?,normal,6,0,0,0,-0.2
+Error while uploading large files.,urgent,5,0,1,0,-0.2
+Website not loading for any users.,urgent,6,0,0,0,0.0
+Please explain how refunds work.,normal,5,0,0,0,0.2
+How do I update my contact number?,normal,7,0,0,0,0.0
+Where can I download monthly reports?,normal,6,0,0,0,-0.2
+Please help me delete my account.,normal,6,0,0,0,0.4
+Email notifications stopped working since morning.,urgent,6,0,0,0,0.0
+Please confirm if my payment was received.,normal,7,0,0,0,0.2
+"Server is down, need help ASAP!",urgent,6,1,0,1,0.0
+Urgent issue: backup system not running.,urgent,6,0,1,1,-0.2
+I need details about your pricing structure.,normal,7,0,0,0,0.0
+Can you reactivate my paused account?,normal,6,0,0,0,0.0
+Gateway timeout issue across all regions.,urgent,6,0,1,0,-0.2
+Please explain how refunds work.,normal,5,0,0,0,0.2
+Urgent issue: backup system not running.,urgent,6,0,1,1,-0.2
+How can I add another user to my account?,normal,9,0,0,0,0.0
+Our app keeps showing 500 internal server error.,urgent,8,0,1,0,-0.2
+Critical outage affecting all clients.,urgent,5,0,0,1,0.0
+What is the refund timeline for cancellations?,normal,7,0,0,0,0.0
+How can I change my subscription plan?,normal,7,0,0,0,0.0
